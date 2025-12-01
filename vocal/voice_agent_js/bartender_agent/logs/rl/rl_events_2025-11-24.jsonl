@@ -1,0 +1,12 @@
+{"traceId":"1234567890","phase":"search","state":{"query":"negroni"},"action":"search_ingredients","outcome":"pending","timestamp":1764001098327}
+{"traceId":"1234567890","phase":"search","state":{"query":"negroni"},"action":"search_ingredients","outcome":"pending","timestamp":1764001106734}
+{"traceId":"1234567890","phase":"search","state":{"query":"negroni"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764001107476}
+{"traceId":"1234567890","phase":"search","state":{"query":"negroni"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764001107477}
+{"traceId":"1234567890","phase":"search","state":{"query":"negroni"},"action":"search_ingredients","outcome":"pending","timestamp":1764002341979}
+{"traceId":"1234567890","phase":"search","state":{"query":"negroni"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764002342016}
+{"traceId":"1","phase":"search","state":{"query":"white rum"},"action":"search_ingredients","outcome":"pending","timestamp":1764002651238}
+{"traceId":"1","phase":"search","state":{"query":"white rum"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764002653365}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":"pending","timestamp":1764002659015}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764002659150}
+{"traceId":"123","phase":"search","state":{"query":"bourbon"},"action":"search_ingredients","outcome":"pending","timestamp":1764002667613}
+{"traceId":"123","phase":"search","state":{"query":"bourbon"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764002667739}

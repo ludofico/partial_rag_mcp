@@ -1,0 +1,73 @@
+defaults:
+  - _self_
+
+name: "bartender_rl_synthetic_generation"
+
+# Input configuration: The seeds extracted from your scrape.db
+input_dataset:
+  path: "nemo_seeds.jsonl"
+  format: "jsonl"
+  fields:
+    - "name"
+    - "ingredients"
+    - "make"
+    - "history"
+    - "taste"
+    - "glass"
+
+# Generation configuration
+generation:
+  # Configure for local Ollama (OpenAI-compatible endpoint)
+  backend: "openai"
+  model: "llama3.1:8b"
+  base_url: "http://host.docker.internal:11434/v1"
+  api_key: "ollama"
+
+  temperature: 0.8
+  max_tokens: 2048
+
+  # The prompt template for generating RLHF data
+  prompt: |
+    You are an expert mixologist and AI trainer. Your task is to generate a high-quality Reinforcement Learning (RLHF) dataset for a bartender agent.
+
+    ### Context (Drink Profile)
+    - **Name**: {name}
+    - **Ingredients**: {ingredients}
+    - **Instructions**: {make}
+    - **History**: {history}
+    - **Taste Profile**: {taste}
+    - **Glass**: {glass}
+
+    ### Task
+    Generate a JSON list containing **3 distinct training scenarios** based on the drink above.
+
+    1.  **Scenario A (Easy - Recipe/Fact)**: A direct question about how to make the drink or its ingredients.
+    2.  **Scenario B (Medium - History/Variant)**: A question about the drink's origin, history, or a variation.
+    3.  **Scenario C (Hard - Complex/Pairing)**: A multi-step request (e.g., "I want something like X but for dinner") or a food pairing question.
+
+    ### Output Format (JSON Only)
+    For each scenario, provide:
+    - `question`: The user's query.
+    - `chosen_response`: A response that is **correct**, **charismatic** (bartender persona), and **helpful**. (Score: 1.0)
+    - `rejected_response`: A response that is **hallucinated** (wrong ingredients), **boring**, **rude**, or **dangerous**. (Score: 0.1)
+    - `difficulty`: "Easy", "Medium", or "Hard".
+    - `category`: "Recipe", "History", "Pairing", "Recommendation", or "Variant".
+
+    ### Example Output Structure
+    [
+      {
+        "question": "...",
+        "chosen_response": "...",
+        "rejected_response": "...",
+        "difficulty": "Easy",
+        "category": "Recipe"
+      },
+      ...
+    ]
+
+    **IMPORTANT**: Output ONLY the valid JSON list. Do not add markdown formatting or extra text.
+
+# Output configuration
+output_dataset:
+  path: "bartender_rl_synthetic.jsonl"
+  format: "jsonl"

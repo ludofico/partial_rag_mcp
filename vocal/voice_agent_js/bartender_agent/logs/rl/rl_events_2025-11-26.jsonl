@@ -1,0 +1,40 @@
+{"traceId":"assistant-1","phase":"search","state":{"query":"Acronym cocktail"},"action":"search_ingredients","outcome":"pending","timestamp":1764152364718}
+{"traceId":"assistant-1","phase":"search","state":{"query":"Acronym cocktail"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764152368057}
+{"traceId":"1","phase":"search","state":{"query":"Acronym cocktail"},"action":"search_ingredients","outcome":"pending","timestamp":1764152372095}
+{"traceId":"1","phase":"search","state":{"query":"Acronym cocktail"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764152372245}
+{"traceId":"1","phase":"knowledge","state":{"query":"Acronym cocktail","searchType":"name"},"action":"search_recipe_knowledge","outcome":"pending","timestamp":1764152375990}
+{"traceId":"assistant-1","phase":"search","state":{"query":"cocktails"},"action":"search_ingredients","outcome":"pending","timestamp":1764152622164}
+{"traceId":"assistant-1","phase":"search","state":{"query":"cocktails"},"action":"search_ingredients","outcome":{"count":8,"top_score":0.3235996961593628},"timestamp":1764152623603}
+{"traceId":"1","phase":"search","state":{"query":"Amaretto di Zaronno"},"action":"search_ingredients","outcome":"pending","timestamp":1764152755451}
+{"traceId":"1","phase":"search","state":{"query":"Amaretto di Zaronno"},"action":"search_ingredients","outcome":{"count":3,"top_score":0.4999518394470215},"timestamp":1764152755823}
+{"traceId":"trace-12345","phase":"knowledge","state":{"query":"","searchType":"random"},"action":"search_recipe_knowledge","outcome":"pending","timestamp":1764152801867}
+{"traceId":"chat123","phase":"knowledge","state":{"query":"","searchType":"random"},"action":"search_recipe_knowledge","outcome":"pending","timestamp":1764152805170}
+{"traceId":"chat-123","phase":"knowledge","state":{"query":"","searchType":"random"},"action":"search_recipe_knowledge","outcome":"pending","timestamp":1764152808450}
+{"traceId":"1","phase":"knowledge","state":{"query":"velvety","searchType":"full_text"},"action":"search_recipe_knowledge","outcome":"pending","timestamp":1764153954923}
+{"traceId":"1","phase":"knowledge","state":{"query":"velvety","searchType":"full_text"},"action":"search_recipe_knowledge","outcome":{"count":1},"timestamp":1764153954990}
+{"traceId":"12345","phase":"knowledge","state":{"query":"","searchType":"random"},"action":"search_recipe_knowledge","outcome":"pending","timestamp":1764153959943}
+{"traceId":"12345","phase":"knowledge","state":{"query":"","searchType":"random"},"action":"search_recipe_knowledge","outcome":{"count":10},"timestamp":1764153959954}
+{"traceId":"1","phase":"search","state":{"query":"Irish cream liqueur"},"action":"search_ingredients","outcome":"pending","timestamp":1764153960551}
+{"traceId":"1","phase":"search","state":{"query":"Irish cream liqueur"},"action":"search_ingredients","outcome":{"count":10,"top_score":0.3594090938568115},"timestamp":1764153963072}
+{"traceId":"1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":"pending","timestamp":1764154130684}
+{"traceId":"1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":{"count":10,"top_score":0.3996219336986542},"timestamp":1764154131057}
+{"traceId":"chat-1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":"pending","timestamp":1764154134915}
+{"traceId":"chat-1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":{"count":10,"top_score":0.3996219336986542},"timestamp":1764154134926}
+{"traceId":"demo1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":"pending","timestamp":1764154181807}
+{"traceId":"demo1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":{"count":10,"top_score":0.3996219336986542},"timestamp":1764154181818}
+{"traceId":"1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":"pending","timestamp":1764154189523}
+{"traceId":"1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":{"count":10,"top_score":0.3996219336986542},"timestamp":1764154189534}
+{"traceId":"assistant-1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":"pending","timestamp":1764154195350}
+{"traceId":"assistant-1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":{"count":10,"top_score":0.3996219336986542},"timestamp":1764154195358}
+{"traceId":"assistant-1","phase":"search","state":{"query":"rum"},"action":"search_ingredients","outcome":"pending","timestamp":1764154200669}
+{"traceId":"assistant-1","phase":"search","state":{"query":"rum"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764154200955}
+{"traceId":"1","phase":"knowledge","state":{"query":"Fruity Ring","searchType":"name"},"action":"search_recipe_knowledge","outcome":"pending","timestamp":1764154246335}
+{"traceId":"1","phase":"knowledge","state":{"query":"Fruity Ring","searchType":"name"},"action":"search_recipe_knowledge","outcome":{"count":0},"timestamp":1764154246358}
+{"traceId":"1","phase":"knowledge","state":{"query":"fruity ring","searchType":"name"},"action":"search_recipe_knowledge","outcome":"pending","timestamp":1764154249937}
+{"traceId":"1","phase":"knowledge","state":{"query":"fruity ring","searchType":"name"},"action":"search_recipe_knowledge","outcome":{"count":0},"timestamp":1764154249948}
+{"traceId":"1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":"pending","timestamp":1764154253430}
+{"traceId":"1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":{"count":10,"top_score":0.3996219336986542},"timestamp":1764154253440}
+{"traceId":"1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":"pending","timestamp":1764154305078}
+{"traceId":"1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":{"count":10,"top_score":0.3996219336986542},"timestamp":1764154305088}
+{"traceId":"assistant-1","phase":"search","state":{"query":"Vodka"},"action":"search_ingredients","outcome":"pending","timestamp":1764154308999}
+{"traceId":"assistant-1","phase":"search","state":{"query":"Vodka"},"action":"search_ingredients","outcome":{"count":8,"top_score":0.40018343925476074},"timestamp":1764154309330}

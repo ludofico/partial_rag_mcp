@@ -1,0 +1,133 @@
+version: "3.8"
+
+services:
+  # ═══════════════════════════════════════════════════════════════
+  # Voice Agent - Main Application
+  # ═══════════════════════════════════════════════════════════════
+  voice-agent:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      # LLM Provider: 'groq' for Groq API, 'ollama' for Ollama server
+      - LLM_PROVIDER=${LLM_PROVIDER:-ollama}
+      - GROQ_API_KEY=${GROQ_API_KEY}
+      - OLLAMA_API_URL=${OLLAMA_API_URL:-http://localhost:11434}
+      - OLLAMA_MODEL=${OLLAMA_MODEL:-llama3.2:3b}
+      # STT Configuration
+      - STT_PROVIDER=whisper-api
+      - WHISPER_API_URL=http://whisper:9000
+      # TTS Configuration
+      - TTS_PROVIDER=piper-wyoming
+      - PIPER_HOST=piper
+      - PIPER_PORT=10200
+    depends_on:
+      - whisper
+      - piper
+    restart: unless-stopped
+    networks:
+      - voice-agent-network
+
+  # ═══════════════════════════════════════════════════════════════
+  # Whisper ASR - Speech-to-Text Service
+  # Uses CPU by default. For GPU, uncomment deploy section
+  # ═══════════════════════════════════════════════════════════════
+  whisper:
+    image: onerahmet/openai-whisper-asr-webservice:latest
+    ports:
+      - "9000:9000"
+    environment:
+      - ASR_MODEL=base
+      - ASR_ENGINE=faster_whisper
+    volumes:
+      - whisper_cache:/root/.cache
+    # Uncomment below for NVIDIA GPU acceleration
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]
+    restart: unless-stopped
+    networks:
+      - voice-agent-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # ═══════════════════════════════════════════════════════════════
+  # Piper TTS - Text-to-Speech Service (Wyoming Protocol)
+  # Ultra-fast neural TTS
+  # ═══════════════════════════════════════════════════════════════
+  piper:
+    image: rhasspy/wyoming-piper:latest
+    ports:
+      - "10200:10200"
+    volumes:
+      - piper_data:/data
+    command: --voice en_US-lessac-medium
+    restart: unless-stopped
+    networks:
+      - voice-agent-network
+
+  # ═══════════════════════════════════════════════════════════════
+  # Ollama - Local LLM (Optional, for self-hosted inference)
+  # Remove GPU reservation if using CPU only
+  # ═══════════════════════════════════════════════════════════════
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped
+    networks:
+      - voice-agent-network
+    # Pull model on startup
+    # Run: docker exec -it voice_agent_js-ollama-1 ollama pull llama3.2:3b
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:11434/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    profiles:
+      - local-llm # Only start with: docker-compose --profile local-llm up
+
+  # ═══════════════════════════════════════════════════════════════
+  # Redis - Optional: For session storage and caching
+  # ═══════════════════════════════════════════════════════════════
+  redis:
+    image: redis:alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+    networks:
+      - voice-agent-network
+    profiles:
+      - cache
+
+networks:
+  voice-agent-network:
+    driver: bridge
+
+volumes:
+  whisper_cache:
+  ollama_data:
+  redis_data:
+  piper_data:

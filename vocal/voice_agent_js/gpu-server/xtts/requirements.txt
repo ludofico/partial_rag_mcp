@@ -1,0 +1,8 @@
+TTS
+fastapi
+uvicorn
+uvloop
+scipy
+numpy
+transformers==4.36.2
+torch --index-url https://download.pytorch.org/whl/cu118

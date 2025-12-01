@@ -1,0 +1,64 @@
+{"traceId":"1","phase":"search","state":{"query":"bourbon"},"action":"search_ingredients","outcome":"pending","timestamp":1764063628363}
+{"traceId":"1","phase":"search","state":{"query":"bourbon"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764063628387}
+{"traceId":"1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":"pending","timestamp":1764063631593}
+{"traceId":"1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764063631657}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":"pending","timestamp":1764063673715}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764063673726}
+{"traceId":"1","phase":"search","state":{"query":"bourbon"},"action":"search_ingredients","outcome":"pending","timestamp":1764063677323}
+{"traceId":"1","phase":"search","state":{"query":"bourbon"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764063677337}
+{"traceId":"trace123","phase":"search","state":{"query":"bourbon"},"action":"search_ingredients","outcome":"pending","timestamp":1764063913282}
+{"traceId":"trace123","phase":"search","state":{"query":"bourbon"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764063913525}
+{"traceId":"123","phase":"search","state":{"query":"bourbon"},"action":"search_ingredients","outcome":"pending","timestamp":1764063916962}
+{"traceId":"123","phase":"search","state":{"query":"bourbon"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764063916975}
+{"traceId":"1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":"pending","timestamp":1764063920211}
+{"traceId":"1","phase":"search","state":{"query":"vodka"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764063920377}
+{"traceId":"123","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":"pending","timestamp":1764064061491}
+{"traceId":"123","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764064061767}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":"pending","timestamp":1764064065286}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764064065297}
+{"traceId":"trace-123","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":"pending","timestamp":1764064209025}
+{"traceId":"trace-123","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":{"count":5,"top_score":0.5178424715995789},"timestamp":1764064209051}
+{"traceId":"trace-001","phase":"validate","state":{"recipeName":"Gin Fizz"},"action":"validate_recipe","outcome":"pending","timestamp":1764064213751}
+{"traceId":"trace-001","phase":"validate","state":{"recipeName":"Gin Fizz"},"action":"validate_recipe","outcome":{"valid":true},"timestamp":1764064213751}
+{"traceId":"trace-123","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":"pending","timestamp":1764064304678}
+{"traceId":"trace-123","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":{"count":5,"top_score":0.5178424715995789},"timestamp":1764064304699}
+{"traceId":"1","phase":"search","state":{"query":"Tonic Water"},"action":"search_ingredients","outcome":"pending","timestamp":1764064308050}
+{"traceId":"1","phase":"search","state":{"query":"Tonic Water"},"action":"search_ingredients","outcome":{"count":5,"top_score":0.6521028876304626},"timestamp":1764064308310}
+{"traceId":"trace-001","phase":"validate","state":{"recipeName":"Gin Fizz"},"action":"validate_recipe","outcome":"pending","timestamp":1764064313379}
+{"traceId":"trace-001","phase":"validate","state":{"recipeName":"Gin Fizz"},"action":"validate_recipe","outcome":{"valid":true},"timestamp":1764064313380}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":"pending","timestamp":1764064480402}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":{"count":5,"top_score":0.5178424715995789},"timestamp":1764064480429}
+{"traceId":"trace-001","phase":"validate","state":{"recipeName":"Gin Fizz"},"action":"validate_recipe","outcome":"pending","timestamp":1764064484187}
+{"traceId":"trace-001","phase":"validate","state":{"recipeName":"Gin Fizz"},"action":"validate_recipe","outcome":{"valid":true},"timestamp":1764064484188}
+{"traceId":"trace1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":"pending","timestamp":1764064514763}
+{"traceId":"trace1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":{"count":5,"top_score":0.5178424715995789},"timestamp":1764064514784}
+{"traceId":"trace-001","phase":"validate","state":{"recipeName":"Gin Fizz"},"action":"validate_recipe","outcome":"pending","timestamp":1764064518655}
+{"traceId":"trace-001","phase":"validate","state":{"recipeName":"Gin Fizz"},"action":"validate_recipe","outcome":{"valid":true},"timestamp":1764064518655}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":"pending","timestamp":1764064851305}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764064851330}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":"pending","timestamp":1764065234818}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":{"count":2,"top_score":0.32203617691993713},"timestamp":1764065234863}
+{"traceId":"73aea740-6579-44b6-b052-ea7570e87006","phase":"validate","state":{"recipeName":"Gin Tonic"},"action":"validate_recipe","outcome":"pending","timestamp":1764065242676}
+{"traceId":"73aea740-6579-44b6-b052-ea7570e87006","phase":"validate","state":{"recipeName":"Gin Tonic"},"action":"validate_recipe","outcome":{"valid":true},"timestamp":1764065242676}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":"pending","timestamp":1764065343597}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":{"count":2,"top_score":0.32203617691993713},"timestamp":1764065343614}
+{"traceId":"1","phase":"search","state":{"query":"coca cola"},"action":"search_ingredients","outcome":"pending","timestamp":1764065533311}
+{"traceId":"1","phase":"search","state":{"query":"coca cola"},"action":"search_ingredients","outcome":{"count":10,"top_score":0.4653741419315338},"timestamp":1764065535736}
+{"traceId":"12345","phase":"validate","state":{"recipeName":"Coca-Ginger Fizz"},"action":"validate_recipe","outcome":"pending","timestamp":1764065540804}
+{"traceId":"12345","phase":"validate","state":{"recipeName":"Coca-Ginger Fizz"},"action":"validate_recipe","outcome":{"valid":true},"timestamp":1764065540804}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":"pending","timestamp":1764066122247}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":{"count":3,"top_score":0.35658469796180725},"timestamp":1764066122266}
+{"traceId":"12345","phase":"validate","state":{"recipeName":"Ginger Gin Fizz"},"action":"validate_recipe","outcome":"pending","timestamp":1764066127448}
+{"traceId":"12345","phase":"validate","state":{"recipeName":"Ginger Gin Fizz"},"action":"validate_recipe","outcome":{"valid":true},"timestamp":1764066127448}
+{"traceId":"123","phase":"search","state":{"query":"lime"},"action":"search_ingredients","outcome":"pending","timestamp":1764066131165}
+{"traceId":"123","phase":"search","state":{"query":"lime"},"action":"search_ingredients","outcome":{"count":3,"top_score":0.36974307894706726},"timestamp":1764066133529}
+{"traceId":"trace123","phase":"search","state":{"query":"bourbon"},"action":"search_ingredients","outcome":"pending","timestamp":1764066196816}
+{"traceId":"trace123","phase":"search","state":{"query":"bourbon"},"action":"search_ingredients","outcome":{"count":0},"timestamp":1764066196847}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":"pending","timestamp":1764066200210}
+{"traceId":"1","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":{"count":3,"top_score":0.35658469796180725},"timestamp":1764066200220}
+{"traceId":"12345","phase":"validate","state":{"recipeName":"Reza Ginger Fizz"},"action":"validate_recipe","outcome":"pending","timestamp":1764066205040}
+{"traceId":"12345","phase":"validate","state":{"recipeName":"Reza Ginger Fizz"},"action":"validate_recipe","outcome":{"valid":true},"timestamp":1764066205040}
+{"traceId":"123","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":"pending","timestamp":1764067694719}
+{"traceId":"123","phase":"search","state":{"query":"gin"},"action":"search_ingredients","outcome":{"count":3,"top_score":0.35658469796180725},"timestamp":1764067694756}
+{"traceId":"12345","phase":"validate","state":{"recipeName":"Ginger Negroni"},"action":"validate_recipe","outcome":"pending","timestamp":1764067701139}
+{"traceId":"12345","phase":"validate","state":{"recipeName":"Ginger Negroni"},"action":"validate_recipe","outcome":{"valid":true},"timestamp":1764067701139}
