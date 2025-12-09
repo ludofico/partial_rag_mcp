@@ -1,3 +1,0 @@
-[submodule "test/bar/bar"]
-	path = test/bar/bar
-	url = https://github.com/ludovicovalenzano/voiceAi.git
